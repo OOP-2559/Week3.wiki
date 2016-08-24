@@ -15,5 +15,5 @@ Fields เป็นพื้นที่เก็บข้อมูลภาย�
 ###[modifiers](https://github.com/OOP-2559/Week3/wiki/modifiers)
 ###[Properties](https://github.com/OOP-2559/Week3/wiki/Properties)
 ###[Constructors](https://github.com/OOP-2559/Week3/wiki/Constructors)
-###[สรุป](https://github.com/OOP-2559/Week3/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B)
 ###[Destructor](https://github.com/OOP-2559/Week3/wiki/Destructor)
+###[สรุป](https://github.com/OOP-2559/Week3/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B)
